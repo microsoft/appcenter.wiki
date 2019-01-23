@@ -1,7 +1,7 @@
 **Project Management**
-* [[Planning-Process]]
+* [[Planning]]
 * [[Roadmap]]
-* [[Iteration-Plans]]
+* [[Iterations]]
 
 
 **Documentation**
