@@ -22,18 +22,26 @@ Our roadmap covers the following themes:
 - improving documentation and samples
 - becoming more transparent during planning
 
-## Fundamentals
+## Platform Support
 
-* :runner: Publish public iteration plans with details on what we hope to work on and deliver the following month
+- Add first-class WinForm and WPF support
+- Add .NET Core 3 support
+* :muscle: Add support for progressive web apps and single page apps
 
 ## HockeyApp
 
 * :runner: Continue to improve support for the current HockeyApp user scenarios
-* :runner: Create a migration path into App Center
+* :runner: Create a migration path into App Center for current HockeyApp users
 
-## Backend
+## Mobile Backend
 
-* :runner: Introduce new backend identity, storage and compute services for mobile application development
+* :runner: Introduce new identity, storage and compute backend services for mobile application development
+* :runner: Overhaul the Push service with simpler interfaces and more capabilities
+* GA all backend services including Push
+
+## Integrations
+
+* Better integrate with other tools and services within the Microsoft developer ecosphere
 
 ## Summary
 
