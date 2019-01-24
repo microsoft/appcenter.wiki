@@ -1,6 +1,6 @@
 # FAQ
 
-## Why Github?
+## Why does this repository exist?
 We spend a lot of time debating about priorities and what we feel are the most important features and changes you're looking for. By bringing a significant portion of what hope to do and are currently doing into a forum where early designs can be shared we hope to make you the most productive developer possible.
 
 ## What things should I expect here?
