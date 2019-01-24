@@ -4,6 +4,7 @@
 * [[Iterations]]
 
 
-**Documentation**
-* [App Center](https://docs.microsoft.com/en-us/appcenter/)
+**Resources**
+* [Documentation](https://docs.microsoft.com/en-us/appcenter/)
 * [API](https://openapi.appcenter.ms)
+* [[Repositories]]
