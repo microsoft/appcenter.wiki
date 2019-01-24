@@ -1,1 +1,1 @@
-[Check it App Center today.](https://appcenter.ms)
+[Check out App Center today.](https://appcenter.ms)
