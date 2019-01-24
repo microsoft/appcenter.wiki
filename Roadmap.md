@@ -24,7 +24,7 @@ Our roadmap covers the following themes:
 
 ## Platform Support
 
-- Add first-class WinForm and WPF support
+- Add first-class UWP and WPF support
 - Add .NET Core 3 support
 * :muscle: Add support for progressive web apps and single page apps
 
