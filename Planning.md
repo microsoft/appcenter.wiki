@@ -2,7 +2,7 @@
 The team has a 6-month high level [[Roadmap]] which defines high level themes and features to be addressed in this timeframe.
 
 ## Iterations
-The work planned during an iteration is captured in the iteration plan (see [[Iterations]]). The feature highlights of each iteration are highlighted in the release notes.
+The work planned during an iteration is captured in the iteration plan (see [[Iteration Plans]]). The feature highlights of each iteration are highlighted in the release notes.
 
 ## Planning
 
