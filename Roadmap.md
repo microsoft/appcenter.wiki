@@ -1,7 +1,5 @@
 # App Center Roadmap 2019 [Draft]
 
-As 2019 kicks off, the App Center team wanted to take our first steps towards a more transparent planning process. 
-
 Legend of annotations:
 
 | Mark | Description |
@@ -20,7 +18,6 @@ Our roadmap covers the following themes:
 - creating next generation Azure mobile services
 - better supporting our existing repositories
 - improving documentation and samples
-- becoming more transparent during planning
 
 ## Platform Support
 
@@ -38,10 +35,6 @@ Our roadmap covers the following themes:
 * :runner: Introduce new identity, storage and compute backend services for mobile application development
 * :runner: Overhaul the Push service with simpler interfaces and more capabilities
 * GA all backend services including Push
-
-## Integrations
-
-* Better integrate with other tools and services within the Microsoft developer ecosphere
 
 ## Summary
 
