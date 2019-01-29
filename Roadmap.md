@@ -1,4 +1,4 @@
-# App Center Roadmap 2019 [Draft]
+# App Center Roadmap 2019
 
 Legend of annotations:
 
