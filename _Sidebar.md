@@ -2,7 +2,6 @@
 * [[Planning]]
 * [[Roadmap]]
 * [[Iteration plans]]
-* [[Inboxes]]
 
 **Resources**
 * [[Repositories]]
