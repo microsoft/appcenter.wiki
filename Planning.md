@@ -6,7 +6,30 @@ The work planned during an iteration is captured in the iteration plan (see [[It
 
 ## Planning
 
-Before each month, we will prioritize features and changes to the service we plan to make in the next iteration. For features, change requests and bugs planned for an iteration, we will create new issues and label them with `plan item` and add a milestone for the specific month the iteration represents. Change requests, feature requests, and bugs that are assigned to a milestone encompass the planned work for the upcoming month. 
+Before each month, we prioritize features and changes to the service we plan to make in the next iteration. For features, change requests and bugs planned for an iteration, we will create new issues and label them with `plan item` and add a milestone for the specific month the iteration represents. Change requests, feature requests, and bugs that are assigned to a milestone encompass the planned work for the upcoming month. 
+
+### Participating
+
+
+
+### Issue tyoes
+There are a few issue templates 
+
+#### Bug
+Reported bugs are placed into the [bug inbox](https://github.com/Microsoft/appcenter/issues?q=is%3Aopen+is%3Aissue+label%3Abug) until triaged and assigned to someone on the App Center team.
+
+#### Change Requests
+We don't always create the best experience right away, but we are committed to getting there. Create a 
+
+#### Feature
+A new set of functionality to add to an App Center.
+
+#### Proposal
+We might not be able to do everything at once, but that. We'll open pull requests against these Github issues so you can share your feedback during the design discussion. 
+
+#### Plan Item
+Bugs, change requests, features and proposals compose a set of 
+
 
 ### How items are selected
 Our roadmap provides a general guide for where our core priorities stand. A significant portion of our team will be focused on delivering roadmap items every iteration, but bugs and change requests will be selected to address issues impacting your everyday use of the service. 
