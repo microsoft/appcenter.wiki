@@ -11,16 +11,16 @@ Before each month, we prioritize features and changes to the service we plan to 
 ### Issue types
 
 #### Bug
-Reported bugs are placed into the [bug inbox](https://github.com/Microsoft/appcenter/issues?q=is%3Aopen+is%3Aissue+label%3Abug) until triaged and assigned to someone on the App Center team. We'll discuss details of the issue with you directly to see how we can resolve your issue.
+Reported bugs are placed into the [bug inbox](https://github.com/Microsoft/appcenter/issues?q=is%3Aopen+is%3Aissue+label%3Abug) until triaged and assigned to someone on the App Center team. We'll discuss details of the issue with you directly to see how we can resolve your issue in a future iteration plan.
 
-#### Change Requests
-We don't always create the best experience right away, but we are committed to getting there. Create a change request for us to discuss changes we should make to existing functionality.
+> For general issues using App Center please contact us through the built-in chat option within the portal
 
-#### Feature
-
+#### Change and Feature Requests
+We don't always create the best experience right away, but we are committed to always improving. Create a change 
+or feature request for us to discuss changes we should make to improve your daily life in App Center.
 
 #### Proposal
-We might not be able to do everything at once, but that. We'll open pull requests against these Github issues so you can share your feedback during the design discussion. 
+We'll share ideas or thoughts on potential future work we'll be tackling to get your input on importance and thhe general design.
 
 #### Plan Item
 Bugs, change requests, features and proposals are plan items added to iteration plans every month. We'll openly discuss design details and share early designs of the features we are working on.
