@@ -30,8 +30,8 @@ Our roadmap covers the following themes:
 * :runner: Continue to improve support for the current HockeyApp user scenarios
 * :runner: Create a migration path into App Center for current HockeyApp users
 
-## Mobile Backend
-
+# Services
+* :runner: Continue to add and support mobile and desktop platform changes for our existing services
 * :runner: Introduce new identity, storage and compute backend services for mobile application development
 * :runner: Overhaul the Push service with simpler interfaces and more capabilities
 * GA all backend services including Push
