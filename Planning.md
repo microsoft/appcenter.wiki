@@ -8,7 +8,7 @@ The work planned during an iteration is captured in the iteration plan (see [[It
 
 Before each month, we prioritize features and changes to the service we plan to make in the next iteration. For features, change requests and bugs planned for an iteration, we will create new issues and label them with `plan item` and add a milestone for the specific month the iteration represents. Change requests, feature requests, and bugs that are assigned to a milestone encompass the planned work for the upcoming month. 
 
-### Issue types
+### Issue types & Labels
 
 #### Bug
 Reported bugs are placed into the [bug inbox](https://github.com/Microsoft/appcenter/issues?q=is%3Aopen+is%3Aissue+label%3Abug) until triaged and assigned to someone on the App Center team. We'll discuss details of the issue with you directly to see how we can resolve your issue in a future iteration plan.
@@ -20,10 +20,19 @@ We don't always create the best experience right away, but we are committed to a
 or feature request for us to discuss changes we should make to improve your daily life in App Center.
 
 #### Proposal
-We'll share ideas or thoughts on potential future work we'll be tackling to get your input on importance and thhe general design.
+We'll share ideas or thoughts on potential future work we'll be tackling to get your input on the feature's importance and the general design.
 
 #### Plan Item
 Bugs, change requests, features and proposals are plan items added to iteration plans every month. We'll openly discuss design details and share early designs of the features we are working on.
+
+#### Help Wanted
+
+These are items where we welcome contributions for the community. 
+
+#### Known Issue
+
+This designates that the item is an issue that we are aware of and likely have no control over.  This can occur when a service we have a dependancy on goes down.
+
 
 ### How items are selected
 Our roadmap provides a general guide for where our core priorities stand. A significant portion of our team are focused on delivering roadmap items every iteration, but bugs and change requests will be selected to address issues impacting your everyday use of the service. 
