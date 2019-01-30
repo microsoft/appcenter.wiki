@@ -25,10 +25,6 @@ We'll share ideas or thoughts on potential future work we'll be tackling to get 
 #### Plan Item
 Bugs, change requests, features and proposals are plan items added to iteration plans every month. We'll openly discuss design details and share early designs of the features we are working on.
 
-#### Help Wanted
-
-These are items where we welcome contributions for the community. 
-
 #### Known Issue
 
 This designates that the item is an issue that we are aware of and likely have no control over.  This can occur when a service we have a dependancy on goes down.
