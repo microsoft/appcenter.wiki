@@ -6,7 +6,7 @@ We spend a lot of time debating about priorities and what we feel are the most i
 ## What things should I expect here?
 You can discuss future items and changes with the team openly and transparently. We'll do our best to provide succinct updates on our short-term and long-term goals while taking feedback on work currently in progress. Running a cloud service leaves a lot to juggle, but we aim to provide first class service through clear communication and expectations.
 
-> For bugs and general support please use the in product chat option to communicate with someone from our support team directly. 
+> ***For general support please use the in product chat option to communicate with someone from our support team***
 
 ## How do I know what is being planned?
 You can refer to the [[Iteration plans]] or [[Roadmap]] page for quick links to active work and goals for our team. 
