@@ -9,4 +9,4 @@ You can discuss future items and changes with the team openly and transparently.
 > For bugs and general support please use the in product chat option to communicate with someone from our support team directly. 
 
 ## How do I know what is being planned?
-You can refer to the [[Iteration plans]] or [[Roadmap]] page for quick links to  on-going on active items and goals for our team. If you feel something is missing you can create an issue around a topic 
+You can refer to the [[Iteration plans]] or [[Roadmap]] page for quick links to active work and goals for our team. 
