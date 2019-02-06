@@ -2,7 +2,7 @@
 * [[Roadmap]]
 * [[Planning]]
 * [[Iteration plans]]
-* [[Issue labels]
+* [[Issue labels]]
 
 **Resources**
 * [[Repositories]]
