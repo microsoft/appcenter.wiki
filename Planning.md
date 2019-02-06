@@ -10,6 +10,8 @@ Before each month, we prioritize features and changes to the service we plan to 
 
 ### Issue types & Labels
 
+For information on how labels are applied refer to the [[Issue labels]] page.
+
 #### Bug
 Reported bugs are placed into the [bug inbox](https://github.com/Microsoft/appcenter/issues?q=is%3Aopen+is%3Aissue+label%3Abug) until triaged and assigned to someone on the App Center team. We'll discuss details of the issue with you directly to see how we can resolve your issue in a future iteration plan.
 
