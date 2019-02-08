@@ -17,3 +17,8 @@ Examples: `build`, `test`, `distribute`, `diagnostics`, `analytics`, `accounts`,
 2. `response required` is used when we need some more information from you to keep the issue open
 3. `stale` is used when an issue has not been modified in 90 days
 4. `keep` is used to keep feature and change requests open that are building community interest
+
+# Automation
+1. Issues marked `response required` by our team will be closed 7 days later if no response is received.
+2. Issues will be marked `stale` after 90 days of inactivity and be automatically closed 7 days later.
+3. Issues marked `keep` will not be automatically closed.
