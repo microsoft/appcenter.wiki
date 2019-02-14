@@ -2,10 +2,9 @@ We use a series of labels and bots to manage the backlog created on our reposito
 
 # Types
 1. `feature request` is for new functionality you want us to work on
-2. `change request` is for existing functionality you want us to change
-3. `bug` let's us know there is a problem you are experiencing
-4. `plan item` is for specific work we are doing within a given month
-5. `iteration plan` is for high level overviews of the work we are doing in a month
+2. `bug` let's us know there is a problem you are experiencing
+3. `plan item` is for specific work we are doing within a given month
+4. `iteration plan` is for high level overviews of the work we are doing in a month
 
 # Service
 A label to identify which specific App Center service an issue applies to will be added to all issues to better direct your request.
