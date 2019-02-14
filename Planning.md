@@ -17,15 +17,14 @@ Reported bugs are placed into the [bug inbox](https://github.com/Microsoft/appce
 
 > For general issues using App Center please contact us through the built-in chat option within the portal
 
-#### Change and Feature Requests
-We don't always create the best experience right away, but we are committed to always improving. Create a change 
-or feature request for us to discuss changes we should make to improve your daily life in App Center.
+#### Feature Requests
+We don't always create the best experience right away, but we are committed to always improving. Create a feature request for us to discuss changes we should make to improve your daily life in App Center.
 
 #### Proposal
 We'll share ideas or thoughts on potential future work we'll be tackling to get your input on the feature's importance and the general design.
 
 #### Plan Item
-Bugs, change requests, features and proposals are plan items added to iteration plans every month. We'll openly discuss design details and share early designs of the features we are working on.
+Bugs, features and proposals are plan items added to iteration plans every month. We'll openly discuss design details and share early designs of the features we are working on.
 
 #### Known Issue
 
@@ -33,7 +32,7 @@ This designates that the item is an issue that we are aware of and likely have n
 
 
 ### How items are selected
-Our roadmap provides a general guide for where our core priorities stand. A significant portion of our team are focused on delivering roadmap items every iteration, but bugs and change requests will be selected to address issues impacting your everyday use of the service. 
+Our roadmap provides a general guide for where our core priorities stand. A significant portion of our team are focused on delivering roadmap items every iteration, but bugs and feature requests will be selected to address issues impacting your everyday use of the service. 
 
 ## Weekly
 Each week we will manage work items, crossing off completed features, triaging issues and publishing updates on our progress. Some changes and enhancements will then be either postponed to later iteration or moved back to the backlog.
