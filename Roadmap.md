@@ -45,7 +45,7 @@ Continue to improve support for the current HockeyApp user scenarios.
 - [x] Silent notifications when releasing [[#122](../issues/122)]
 - [X] Download releases from install portal on unsupported platform [[#82](../issues/82)]
 - [X] Disable in-app update when in guided access mode [[#46](../issues/46)]
-- [ ] :runner: Disable releases [[#121](../issues/121)]
+- [X] Disable releases [[#121](../issues/121)]
 - [ ] In-app update through public distribution groups is not supposed to require log-in [[#182](../issues/182)]
 - [ ] Sparkle support (in-app updates) for macOS beta distribution
 - [ ] Upload .dmg files for macOS
