@@ -43,8 +43,8 @@ Continue to improve support for the current HockeyApp user scenarios.
 - [x] Daily Digest Notifications for Distribution
 - [x] Release to individual testers and multiple distribution groups [[#10](../issues/10)]
 - [x] Silent notifications when releasing [[#122](../issues/122)]
-- [ ] :runner: Download releases from install portal on unsupported platform [[#82](../issues/82)]
-- [ ] :runner: Disable in-app update when in guided access mode [[#46](../issues/46)]
+- [X] Download releases from install portal on unsupported platform [[#82](../issues/82)]
+- [X] Disable in-app update when in guided access mode [[#46](../issues/46)]
 - [ ] :runner: Disable releases [[#121](../issues/121)]
 - [ ] In-app update through public distribution groups is not supposed to require log-in [[#182](../issues/182)]
 - [ ] Sparkle support (in-app updates) for macOS beta distribution
@@ -69,7 +69,25 @@ Create a migration path into App Center for current HockeyApp users.
 - [ ] :runner: Stage 3: Move entire accounts to App Center including all apps
 
 # Services
-* :runner: Continue to add and support mobile and desktop platform changes for our existing services
-* :runner: Introduce new identity, storage and compute backend services for mobile application development
-* :runner: Overhaul the Push service with simpler interfaces and more capabilities
-* GA all backend services including Push
+
+## Identity 
+* :runner: Connect or create an Azure B2C identity provider
+* [ ] Bring your own identity provider support
+* [ ] Enterprise AAD support
+* [ ] End user profile dashboards with cross-service integrations
+
+## Data Sync
+* :runner: Connect or create an Azure Cosmos database
+* :runner: User configuration and profile record store
+* [ ] Visual data browser for stored information
+* [ ] Collaborate on collection documents
+* [ ] Real-time document storage updates
+* [ ] Off-line write support
+
+## File Storage
+* [ ] Manage app resources with Azure blob storage and CDN
+* [ ] Upload and download user generated content 
+
+## Push
+* [ ] Tighter coupling with Azure Notification Hubs
+* [ ] Export for installation device metadata
