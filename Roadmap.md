@@ -65,7 +65,7 @@ Continue to improve support for the current HockeyApp user scenarios.
 ### Migration
 Create a migration path into App Center for current HockeyApp users.
 - [x] Stage 1: Your HockeyApp data in App Center
-- [ ] :runner: Stage 2: Move apps from HockeyApp to App Center
+- [ ] :runner: Stage 2: Move apps from HockeyApp to App Center [[#230](../issues/230)]
 - [ ] :runner: Stage 3: Move accounts to App Center including all apps
 
 # Services
