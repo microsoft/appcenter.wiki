@@ -62,7 +62,7 @@ Continue to improve support for the current HockeyApp user scenarios.
 - [ ] :runner: Filter crash and error groups by build number [[#133](../issues/133)]
 - [ ] :runner: Support for tvOS
 
-### Migration
+### Transition
 Create a migration path into App Center for current HockeyApp users.
 - [x] Stage 1: Your HockeyApp data in App Center
 - [ ] :runner: Stage 2: Move apps from HockeyApp to App Center [[#230](../issues/230)]
