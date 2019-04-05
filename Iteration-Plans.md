@@ -1,10 +1,8 @@
-### March 2019
-* [Iteration Plan](https://github.com/Microsoft/appcenter/issues/107)
-* Recap: TBD
+*  ### [April 2019](https://github.com/Microsoft/appcenter/issues/227)
 
-### February 2019
-* [Iteration Plan](https://github.com/Microsoft/appcenter/issues/1)
-* [Recap](https://github.com/Microsoft/appcenter/issues/1#issuecomment-468114566)
+*  ### [March 2019](https://github.com/Microsoft/appcenter/issues/107)
+
+*  ### [February 2019](https://github.com/Microsoft/appcenter/issues/1)
 
 
 
