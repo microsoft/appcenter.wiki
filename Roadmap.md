@@ -62,6 +62,7 @@ Continue to improve support for the current HockeyApp user scenarios.
 - [ ] :runner: Filter crash and error groups by build number [[#133](../issues/133)]
 - [ ] :runner: Support for tvOS
 - [ ] API to upload custom crashes
+- [ ] Daily digest email for crashes
 
 ### Transition
 Create a migration path into App Center for current HockeyApp users.
