@@ -58,9 +58,9 @@ Continue to improve support for the current HockeyApp user scenarios.
 - [x] ProGuard support
 - [x] Android NDK support
 - [x] Search for crashes by user ID [[#4](../issues/4)]
-- [ ] Upload custom crash API
 - [ ] :runner: Filter crash and error groups by build number [[#133](../issues/133)]
 - [ ] :runner: Support for tvOS
+- [ ] API to upload custom crashes
 
 ### Transition
 Create a migration path into App Center for current HockeyApp users.
