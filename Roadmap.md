@@ -8,9 +8,9 @@ Legend of annotations:
 
 | Mark | Description |
 | ------------- | ------------- |
-| bullet | work not started |
-| check mark | work completed |
-| :runner: | on-going work |
+| :white_large_square: | work not started |
+| :white_large_square: :runner: | on-going work |
+| :ballot_box_with_check: | work completed |
 | :muscle: | stretch goal |
 
 
@@ -73,14 +73,14 @@ Create a migration path into App Center for current HockeyApp users.
 # Services
 
 ## Identity 
-* :runner: Connect or create an Azure B2C identity provider
+* [ ] :runner: Connect or create an Azure B2C identity provider
 * [ ] Bring your own identity provider support
 * [ ] Enterprise AAD support
 * [ ] End user profile dashboards with cross-service integrations
 
 ## Data Sync
-* :runner: Connect or create an Azure Cosmos database
-* :runner: User configuration and profile record store
+* [ ] :runner: Connect or create an Azure Cosmos database
+* [ ] :runner: User configuration and profile record store
 * [ ] Visual data browser for stored information
 * [ ] Collaborate on collection documents
 * [ ] Real-time document storage updates
