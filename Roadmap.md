@@ -73,14 +73,14 @@ Create a migration path into App Center for current HockeyApp users.
 # Services
 
 ## Auth 
-* [ ] :runner: Connect or create an Azure B2C identity provider
+* [x] Connect an Azure B2C identity provider
 * [ ] Bring your own identity provider support
 * [ ] Enterprise AAD support
 * [ ] End user profile dashboards with cross-service integrations
 
 ## Data
-* [ ] :runner: Connect or create an Azure Cosmos database
-* [ ] :runner: User configuration and profile record store
+* [x] Connect or create an Azure Cosmos database
+* [x] User configuration and profile record store
 * [ ] Visual data browser for stored information
 * [ ] Collaborate on collection documents
 * [ ] Real-time document storage updates
