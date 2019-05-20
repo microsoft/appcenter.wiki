@@ -33,7 +33,7 @@ Our roadmap covers the following themes:
 Continue to improve support for the current HockeyApp user scenarios.
 
 - [x] Unity platform support
-- [ ] :runner: Add support to indicate the environment or release type of an app [[#120](../issues/120)]
+- [x] Add support to indicate the environment or release type of an app [[#120](../issues/120)]
 - [ ] First-class UWP and WPF support for Diagnostics, Analytics and Distribution
 - [ ] App Center SDK Carthage support
 - [ ] Add AAD support for organizations and shared distribution groups
