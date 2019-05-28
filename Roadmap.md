@@ -84,7 +84,7 @@ Create a migration path into App Center for current HockeyApp users.
 * [ ] Visual data browser for stored information
 * [ ] Collaborate on collection documents
 * [ ] Real-time document storage updates
-* [ ] Off-line write support
+* [x] Off-line write support
 
 ## File Storage
 * [ ] Manage app resources with Azure blob storage and CDN
