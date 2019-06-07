@@ -42,6 +42,7 @@ Continue to improve support for the current HockeyApp user scenarios.
 - [x] Shared Distribution Groups for organizations
 - [x] Migrate Android tester app to use App Center infrastructure
 - [x] Daily Digest Notifications for Distribution
+- [x] Improved fastlane plugin and released v1.0
 - [x] Release to individual testers and multiple distribution groups [[#10](../issues/10)]
 - [x] Silent notifications when releasing [[#122](../issues/122)]
 - [X] Download releases from install portal on unsupported platform [[#82](../issues/82)]
