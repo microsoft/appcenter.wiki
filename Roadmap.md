@@ -30,7 +30,7 @@ Our roadmap covers the following themes:
 * :muscle: Add support for progressive web apps and single page apps
 
 ## HockeyApp
-Continue to improve support for the current HockeyApp user scenarios.
+Continue to improve support for the current HockeyApp user scenarios until the shutdown date.
 
 - [x] Unity platform support
 - [x] Add support to indicate the environment or release type of an app [[#120](../issues/120)]
