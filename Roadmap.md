@@ -50,7 +50,7 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [X] Disable releases [[#121](../issues/121)]
 - [ ] In-app update through public distribution groups is not supposed to require log-in [[#182](../issues/182)]
 - [ ] Sparkle support (in-app updates) for macOS beta distribution [[#202](../issues/202)]
-- [ ] Upload .dmg files for macOS
+- [ ] Upload .dmg, .pkg files for macOS
 - [ ] Custom apps platform support
 - [ ] Externally hosted builds
 - [ ] Integrate install page with developer portal
