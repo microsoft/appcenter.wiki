@@ -74,9 +74,9 @@ Create a migration path into App Center for current HockeyApp users.
 # Services
 
 ## Auth 
-* [x] Connect an Azure B2C identity management provider
+* [x] Connect an Azure Active Directory B2C identity management provider
 * [ ] Bring your own identity management provider support
-* [ ] Enterprise AAD support
+* [ ] Connect an Azure Active Directory identity management provider
 * [ ] End user profile dashboards with cross-service integrations
 
 ## Data
