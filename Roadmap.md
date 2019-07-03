@@ -82,6 +82,7 @@ Create a migration path into App Center for current HockeyApp users.
 * [x] Connect or create an Azure Cosmos database
 * [x] User configuration and profile record store
 * [ ] Visual data browser for stored information
+* [ ] Visual metric browser for throughput and latency monitoring
 * [ ] Collaborate on collection documents
 * [ ] Real-time document storage updates
 * [x] Off-line write support
