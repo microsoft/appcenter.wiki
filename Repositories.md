@@ -31,4 +31,4 @@
 | Azure DevOps App Center Test           | [(source)](https://github.com/Microsoft/vsts-tasks/tree/master/Tasks/AppCenterTestV1)       |
 | Azure DevOps App Center Distribute     | [(source)](https://github.com/Microsoft/vsts-tasks/tree/master/Tasks/AppCenterDistributeV1) |
 | Fastlane App Center Distribute | [(source)](https://github.com/Microsoft/fastlane-plugin-appcenter)                          |
-| Jenkins Plugin | [(source)](https://github.com/jenkinsci/appcenter-plugin) |
+| Jenkins App Center Plugin | [(source)](https://github.com/jenkinsci/appcenter-plugin) |
