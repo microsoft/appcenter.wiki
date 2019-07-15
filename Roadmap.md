@@ -64,6 +64,10 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [x] Support for tvOS
 - [ ] API to upload custom crashes
 - [ ] Daily digest email for crashes
+- [ ] Indication of first occurrence
+- [ ] iOS SDK “didRecieveMemoryWarninginLastSession”
+- [ ] CLI support for Android ProGuard mappings
+- [ ] Search by exception type
 
 ### Transition
 Create a migration path into App Center for current HockeyApp users.
