@@ -69,7 +69,7 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [ ] iOS SDK “didRecieveMemoryWarninginLastSession"
 - [ ] CLI support for Android ProGuard mappings
 - [ ] Search by exception type
-- [ ] View unsymoblicated crashes info
+- [ ] View unsymbolicated crashes info
 
 
 ### Transition
