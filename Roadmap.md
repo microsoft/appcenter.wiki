@@ -34,7 +34,7 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 
 - [x] Unity platform support
 - [x] Add support to indicate the environment or release type of an app [[#120](../issues/120)]
-- [ ] First-class UWP, WinForms and WPF support for Diagnostics, Analytics and Distribution
+- [x] First-class WinForms and WPF support for Diagnostics, Analytics and Distribution
 - [ ] App Center SDK Carthage support
 - [ ] Add AAD support for organizations and shared distribution groups
 
@@ -48,10 +48,10 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [X] Download releases from install portal on unsupported platform [[#82](../issues/82)]
 - [X] Disable in-app update when in guided access mode [[#46](../issues/46)]
 - [X] Disable releases [[#121](../issues/121)]
+- [x] Upload .msi and .zip for WPF and WinForms apps
 - [ ] In-app update through public distribution groups is not supposed to require log-in [[#182](../issues/182)]
 - [ ] Sparkle support (in-app updates) for macOS beta distribution [[#202](../issues/202)]
 - [ ] Upload .dmg, .pkg files for macOS
-- [ ] Upload .msi and .zip for WPF and WinForms apps
 - [ ] Custom apps platform support
 - [ ] Externally hosted builds
 - [ ] Integrate install page with developer portal
@@ -63,8 +63,8 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [x] Search for crashes by user ID [[#4](../issues/4)]
 - [x] Filter crash and error groups by build number [[#133](../issues/133)]
 - [x] Support for tvOS
-- [ ] Support WPF and WinForms apps
-- [ ] Support sideloaded UWP apps 
+- [x] Support WPF and WinForms apps
+- [ ] Support sideloaded UWP apps
 - [ ] Support iOS extension [[#687](../issues/687)]
 - [ ] API to upload custom crashes
 - [ ] Daily digest email for crashes
