@@ -51,7 +51,7 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [x] Upload .msi and .zip for WPF and WinForms apps
 - [ ] In-app update through public distribution groups is not supposed to require log-in [[#182](../issues/182)]
 - [ ] Sparkle support (in-app updates) for macOS beta distribution [[#202](../issues/202)]
-- [ ] Upload .dmg, .pkg files for macOS
+- [ ] Allow upload of .dmg and .pkg files for macOS
 - [ ] Custom apps platform support
 - [ ] Externally hosted builds
 - [ ] Integrate install page with developer portal
@@ -65,7 +65,7 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [x] Support for tvOS
 - [x] Support WPF and WinForms apps
 - [ ] Support sideloaded UWP apps
-- [ ] Catch crashes ins iOS extensions [[#687](../issues/687)]
+- [ ] Catch crashes ins iOS and macOS extensions [[#687](../issues/687)]
 - [ ] API to upload custom crashes
 - [ ] Daily digest email for crashes
 - [ ] iOS SDK “didRecieveMemoryWarninginLastSession"
