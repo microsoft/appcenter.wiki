@@ -72,7 +72,7 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [ ] CLI support for Android ProGuard mappings
 - [ ] Search by exception type
 - [ ] View unsymbolicated crashes info
-
+- [ ] Equivalent method for setting BitCrashManagerCallbacks [[#1719](https://github.com/microsoft/appcenter-sdk-apple/issues/1719]
 
 ### Transition
 Create a migration path into App Center for current HockeyApp users.
