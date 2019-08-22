@@ -65,7 +65,7 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [x] Support for tvOS
 - [x] Support WPF and WinForms apps
 - [ ] Support sideloaded UWP apps
-- [ ] Catch crashes ins iOS and macOS extensions [[#687](../issues/687)]
+- [ ] Catch crashes in iOS and macOS extensions [[#687](../issues/687)]
 - [ ] API to upload custom crashes
 - [ ] Daily digest email for crashes
 - [ ] iOS SDK “didRecieveMemoryWarninginLastSession"
