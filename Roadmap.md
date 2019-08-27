@@ -68,7 +68,7 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [ ] Catch crashes in iOS and macOS extensions [[#687](../issues/687)]
 - [ ] API to upload custom crashes
 - [ ] Daily digest email for crashes
-- [ ] iOS SDK “didRecieveMemoryWarninginLastSession"
+- [x] SDK method to detect low memory signal
 - [ ] CLI support for Android ProGuard mappings
 - [ ] Search by exception type
 - [ ] View unsymbolicated crashes info
