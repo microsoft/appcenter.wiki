@@ -55,7 +55,7 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [ ] Custom apps platform support
 - [ ] Externally hosted builds
 - [ ] Integrate install page with developer portal
-- [ ] Download page (deep link) for a specific version
+  - [ ] Download page (deep link) for a specific version
 
 ### Diagnostics
 - [x] ProGuard support
