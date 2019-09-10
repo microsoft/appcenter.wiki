@@ -73,7 +73,6 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [ ] Search by exception type
 - [ ] View unsymbolicated crashes info
 - [ ] Equivalent method for setting BitCrashManagerCallbacks [[#1719](https://github.com/microsoft/appcenter-sdk-apple/issues/1719)]
-- [ ] For Unity, extend unhandled exceptions to support sending meta data and attachments
 
 ### Transition
 Create a migration path into App Center for current HockeyApp users.
