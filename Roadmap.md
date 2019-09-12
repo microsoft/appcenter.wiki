@@ -37,6 +37,7 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [x] First-class WinForms and WPF support for Diagnostics, Analytics and Distribution
 - [ ] App Center SDK Carthage support
 - [ ] Add AAD support for organizations and shared distribution groups
+- [ ] Custom apps platform support
 
 ### Distribution
 - [x] Shared Distribution Groups for organizations
@@ -52,7 +53,6 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [ ] In-app update through public distribution groups is not supposed to require log-in [[#182](../issues/182)]
 - [ ] Sparkle support (in-app updates) for macOS beta distribution [[#202](../issues/202)]
 - [x] Allow upload of .dmg and .pkg files for macOS [[#886](../issues/886)]
-- [ ] Custom apps platform support
 - [ ] Externally hosted builds
 - [ ] Integrate install page with developer portal
   - [ ] Download page (deep link) for a specific version
