@@ -66,8 +66,8 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [x] Support WPF and WinForms apps
 - [ ] Support sideloaded UWP apps
 - [ ] Catch crashes in iOS and macOS extensions [[#687](../issues/687)]
-- [ ] API to upload custom crashes [[#31](../issues/31)]
-- [ ] Upload Apple crash logs manually [[#289](../issues/289)]
+- [ ] :runner: API to upload custom crashes [[#31](../issues/31)]
+- [ ] :runner: Upload Apple crash logs manually [[#289](../issues/289)]
 - [ ] Daily digest email for crashes
 - [x] SDK method to detect low memory signal
 - [ ] CLI support for Android ProGuard mappings
