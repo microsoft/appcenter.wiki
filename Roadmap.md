@@ -65,7 +65,7 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [x] Support for tvOS
 - [x] Support WPF and WinForms apps
 - [ ] Support sideloaded UWP apps
-- [ ] Catch crashes in iOS and macOS extensions [[#687](../issues/687)]
+- [ ] :runner: Catch crashes in iOS and macOS extensions [[#687](../issues/687)]
 - [ ] :runner: API to upload custom crashes [[#31](../issues/31)]
 - [ ] :runner: Upload Apple crash logs manually [[#289](../issues/289)]
 - [ ] Daily digest email for crashes
