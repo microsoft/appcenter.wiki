@@ -64,15 +64,15 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [x] Filter crash and error groups by build number [[#133](../issues/133)]
 - [x] Support for tvOS
 - [x] Support WPF and WinForms apps
-- [ ] Support sideloaded UWP apps
+- [x] SDK method to detect low memory signal
+- [ ] :runner: Support sideloaded UWP apps
 - [ ] :runner: Catch crashes in iOS and macOS extensions [[#687](../issues/687)]
 - [ ] :runner: API to upload custom crashes [[#31](../issues/31)]
 - [ ] :runner: Upload Apple crash logs manually [[#289](../issues/289)]
+- [ ] View unsymbolicated crashes info [[#110](../issues/110)]
 - [ ] Daily digest email for crashes
-- [x] SDK method to detect low memory signal
 - [ ] CLI support for Android ProGuard mappings
 - [ ] Search by exception type
-- [ ] View unsymbolicated crashes info [[#110](../issues/110)]
 - [ ] Equivalent method for setting BitCrashManagerCallbacks [[#1719](https://github.com/microsoft/appcenter-sdk-apple/issues/1719)]
 
 ### Transition
