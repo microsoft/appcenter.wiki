@@ -50,9 +50,9 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [X] Disable in-app update when in guided access mode [[#46](../issues/46)]
 - [X] Disable releases [[#121](../issues/121)]
 - [x] Upload .msi and .zip for WPF and WinForms apps
-- [ ] In-app update through public distribution groups is not supposed to require log-in [[#182](../issues/182)]
-- [ ] Sparkle support (in-app updates) for macOS beta distribution [[#202](../issues/202)]
 - [x] Allow upload of .dmg and .pkg files for macOS [[#886](../issues/886)]
+- [ ] :runner: In-app update through public distribution groups is not supposed to require log-in [[#182](../issues/182)]
+- [ ] Sparkle support (in-app updates) for macOS beta distribution [[#202](../issues/202)]
 - [ ] Externally hosted builds
 - [ ] Integrate install page with developer portal
   - [ ] Download page (deep link) for a specific version
