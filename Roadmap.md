@@ -79,7 +79,7 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 Create a migration path into App Center for current HockeyApp users.
 - [x] Stage 1: Your HockeyApp data in App Center
 - [x] Stage 2: Move apps from HockeyApp to App Center [[#230](../issues/230)]
-- [ ] :runner: Stage 3: Make user and accounts management available on App Center
+- [ ] :runner: Stage 3: Make user and accounts management available in App Center
 
 ## Auth 
 - [x] Connect an Azure Active Directory B2C identity management provider
