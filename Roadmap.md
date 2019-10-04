@@ -52,7 +52,7 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [x] Upload .msi and .zip for WPF and WinForms apps
 - [x] Allow upload of .dmg and .pkg files for macOS [[#886](../issues/886)]
 - [x] In-app update through public distribution groups is not supposed to require log-in [[#182](../issues/182)]
-- [ ] :runner: Sparkle support (in-app updates) for macOS beta distribution [[#202](../issues/202)]
+- [x] Sparkle support (in-app updates) for macOS beta distribution [[#202](../issues/202)]
 - [ ] Externally hosted builds
 - [ ] Deep link for release versions
 - [ ] Access to latest 50 releases for testers 
