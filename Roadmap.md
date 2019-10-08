@@ -71,7 +71,6 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [ ] :runner: Upload Apple crash logs manually [[#289](../issues/289)]
 - [ ] View unsymbolicated crashes info [[#110](../issues/110)]
 - [ ] Symbolication and attachments for errors
-- [ ] Daily digest email for crashes
 - [ ] Search by exception type
 - [ ] Equivalent method for setting BitCrashManagerCallbacks [[#1719](https://github.com/microsoft/appcenter-sdk-apple/issues/1719)]
 
