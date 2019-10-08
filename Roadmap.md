@@ -37,7 +37,7 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [x] First-class WinForms and WPF support for Diagnostics, Analytics and Distribution
 - [x] App Center SDK Carthage support
 - [ ] Add AAD support for organizations and shared distribution groups
-- [ ] Custom apps platform support
+- [ ] :runner: Custom apps platform support
 
 ### Distribution
 - [x] Shared Distribution Groups for organizations
@@ -79,7 +79,7 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 Create a migration path into App Center for current HockeyApp users.
 - [x] Stage 1: Your HockeyApp data in App Center
 - [x] Stage 2: Move apps from HockeyApp to App Center [[#230](../issues/230)]
-- [ ] :runner: Stage 3: Switch user and accounts management from HockeyApp to App Center
+- [x] Stage 3: Switch user and accounts management from HockeyApp to App Center
 
 ## Auth 
 - [x] Connect an Azure Active Directory B2C identity management provider
