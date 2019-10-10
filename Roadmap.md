@@ -73,6 +73,7 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [ ] Symbolication and attachments for errors
 - [ ] Search by exception type
 - [ ] Equivalent method for setting BitCrashManagerCallbacks [[#1719](https://github.com/microsoft/appcenter-sdk-apple/issues/1719)]
+- [ ] Handled exceptions for Android apps [[#827](https://github.com/microsoft/appcenter/issues/827)]
 
 ### Transition
 Create a migration path into App Center for current HockeyApp users.
