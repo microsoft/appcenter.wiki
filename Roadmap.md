@@ -54,7 +54,7 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [x] In-app update through public distribution groups is not supposed to require log-in [[#182](../issues/182)]
 - [x] Sparkle support (in-app updates) for macOS beta distribution [[#202](../issues/202)]
 - [ ] :runner: Externally hosted builds
-- [ ] Deep link for release versions
+- [x] Deep link for release versions
 - [ ] Access to latest 50 releases for testers 
 
 ### Diagnostics
@@ -69,8 +69,8 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [ ] :runner: Catch crashes in iOS and macOS extensions [[#687](../issues/687)]
 - [ ] :runner: API to upload custom crashes [[#31](../issues/31)]
 - [ ] :runner: Upload Apple crash logs manually [[#289](../issues/289)]
-- [ ] View unsymbolicated crashes info [[#110](../issues/110)]
-- [ ] Symbolication and attachments for errors
+- [ ] :runner: View unsymbolicated crashes info [[#110](../issues/110)]
+- [ ] :runner: Symbolication and attachments for errors
 - [ ] Search by exception type
 - [ ] Equivalent method for setting BitCrashManagerCallbacks [[#1719](https://github.com/microsoft/appcenter-sdk-apple/issues/1719)]
 - [ ] Handled exceptions for Android apps [[#827](https://github.com/microsoft/appcenter/issues/827)]
