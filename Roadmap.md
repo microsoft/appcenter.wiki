@@ -66,8 +66,8 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [x] Support WPF and WinForms apps
 - [x] SDK method to detect low memory signal
 - [ ] :runner: Support sideloaded UWP apps
-- [ ] :runner: Catch crashes in iOS and macOS extensions [[#687](../issues/687)]
-- [ ] :runner: API to upload custom crashes [[#31](../issues/31)]
+- [x] Catch crashes in iOS and macOS extensions [[#687](../issues/687)]
+- [x] API to upload custom crashes [[#31](../issues/31)]
 - [ ] :runner: Upload Apple crash logs manually [[#289](../issues/289)]
 - [ ] :runner: View unsymbolicated crashes info [[#110](../issues/110)]
 - [ ] :runner: Symbolication and attachments for errors
