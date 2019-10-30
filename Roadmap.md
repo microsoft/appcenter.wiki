@@ -65,7 +65,7 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [x] Support for tvOS
 - [x] Support WPF and WinForms apps
 - [x] SDK method to detect low memory signal
-- [ ] :runner: Support sideloaded UWP apps
+- [x] Support sideloaded UWP apps
 - [x] Catch crashes in iOS and macOS extensions [[#687](../issues/687)]
 - [x] API to upload custom crashes [[#31](../issues/31)]
 - [ ] :runner: Upload Apple crash logs manually [[#289](../issues/289)]
