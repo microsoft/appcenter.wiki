@@ -36,7 +36,7 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [x] Add support to indicate the environment or release type of an app [[#120](../issues/120)]
 - [x] First-class WinForms and WPF support for Diagnostics, Analytics and Distribution
 - [x] App Center SDK Carthage support
-- [ ] Add AAD support for organizations and shared distribution groups
+- [ ] :runner: Add AAD support for organizations and shared distribution groups
 - [ ] :runner: Custom apps platform support
 
 ### Distribution
