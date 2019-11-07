@@ -70,10 +70,10 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [x] API to upload custom crashes [[#31](../issues/31)]
 - [ ] :runner: Upload Apple crash logs manually [[#289](../issues/289)]
 - [ ] :runner: View unsymbolicated crashes info [[#110](../issues/110)]
-- [ ] :runner: Symbolication and attachments for errors
-- [ ] Search by exception type
+- [ ] :runner: Attachments for errors
+- [x] Search by exception type
 - [ ] Equivalent method for setting BitCrashManagerCallbacks [[#1719](https://github.com/microsoft/appcenter-sdk-apple/issues/1719)]
-- [ ] Handled exceptions for Android apps [[#827](https://github.com/microsoft/appcenter/issues/827)]
+- [x] Handled exceptions for Android apps [[#827](https://github.com/microsoft/appcenter/issues/827)]
 
 ### Transition
 Create a migration path into App Center for current HockeyApp users.
