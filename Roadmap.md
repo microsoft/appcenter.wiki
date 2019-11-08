@@ -68,12 +68,15 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [x] Support sideloaded UWP apps
 - [x] Catch crashes in iOS and macOS extensions [[#687](../issues/687)]
 - [x] API to upload custom crashes [[#31](../issues/31)]
+- [x] Search by exception type
+- [x] Handled exceptions for Android apps [[#827](https://github.com/microsoft/appcenter/issues/827)]
 - [ ] :runner: Upload Apple crash logs manually [[#289](../issues/289)]
 - [ ] :runner: View unsymbolicated crashes info [[#110](../issues/110)]
 - [ ] :runner: Attachments for errors
-- [x] Search by exception type
+- [ ] :runner: Show unsymbolicated crashes and include in total counts [#110, #939 ]
+- [ ] :runner: Support deobfuscation for R8/D8 [#698, #458]
 - [ ] Equivalent method for setting BitCrashManagerCallbacks [[#1719](https://github.com/microsoft/appcenter-sdk-apple/issues/1719)]
-- [x] Handled exceptions for Android apps [[#827](https://github.com/microsoft/appcenter/issues/827)]
+
 
 ### Transition
 Create a migration path into App Center for current HockeyApp users.
