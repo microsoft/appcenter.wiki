@@ -72,9 +72,9 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [x] Handled exceptions for Android apps [[#827](https://github.com/microsoft/appcenter/issues/827)]
 - [ ] :runner: Upload Apple crash logs manually [[#289](../issues/289)]
 - [ ] :runner: View unsymbolicated crashes info [[#110](../issues/110)]
-- [ ] :runner: Attachments for errors
+- [x] Attachments for errors
 - [ ] :runner: Show unsymbolicated crashes and include in total counts [#110, #939 ]
-- [ ] :runner: Support deobfuscation for R8/D8 [#698, #458]
+- [x] Support deobfuscation for R8/D8 [#698, #458]
 - [ ] Equivalent method for setting BitCrashManagerCallbacks [[#1719](https://github.com/microsoft/appcenter-sdk-apple/issues/1719)]
 
 
