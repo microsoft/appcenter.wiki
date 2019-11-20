@@ -75,6 +75,7 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [ ] :runner: Upload Apple crash logs manually [[#289](../issues/289)]
 - [ ] :runner: View unsymbolicated crashes info [[#110](../issues/110)]
 - [ ] :runner: Show unsymbolicated crashes and include in total counts [[#110](../issues/110), [#939](../issues/939)]
+- [ ] :runner: Process .so files for NDK Crash symbolication [[#1160](../issues/1160)]
 - [ ] Equivalent method for setting BitCrashManagerCallbacks [[#1719](https://github.com/microsoft/appcenter-sdk-apple/issues/1719)]
 - [ ] Support deobfuscation for DexGuard [[#220](../issues/220)]
 
