@@ -88,7 +88,7 @@ Create a migration path into App Center for current HockeyApp users.
 
 ## Auth 
 - [x] Connect an Azure Active Directory B2C identity management provider
-- [ ] :runner: Support for React Native and Unity platforms
+- [x] Support for React Native and Unity platforms
 - [ ] Bring your own identity management provider support (e.g. Auth0 and Firebase Authentication)
 - [ ] Connect an Azure Active Directory identity management provider
 - [ ] Free tier without an Azure subscription
