@@ -38,7 +38,6 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [x] App Center SDK Carthage support
 - [x] AAD support for Shared Distribution Groups
 - [x] Custom apps platform support
-- [ ] AAD support for Teams
 
 ### Distribution
 - [x] Shared Distribution Groups for organizations
