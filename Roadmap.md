@@ -55,7 +55,6 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [x] Sparkle support (in-app updates) for macOS beta distribution [[#202](../issues/202)]
 - [x] Externally hosted builds
 - [x] Deep link for release versions
-- [ ] Access to latest 50 releases for testers 
 
 ### Diagnostics
 - [x] ProGuard support
@@ -75,9 +74,9 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [x] Process .so files for NDK Crash symbolication [[#1160](../issues/1160)]
 - [x] View unsymbolicated crashes info [[#110](../issues/110)]
 - [x] Show unsymbolicated crashes and include in total counts [[#110](../issues/110), [#939](../issues/939)]
+- [x] Support deobfuscation for DexGuard [[#220](../issues/220)]
 - [ ] :runner: Upload Apple crash logs manually [[#289](../issues/289)]
 - [ ] Equivalent method for setting BitCrashManagerCallbacks [[#1719](https://github.com/microsoft/appcenter-sdk-apple/issues/1719)]
-- [ ] Support deobfuscation for DexGuard [[#220](../issues/220)]
 
 ### Transition
 Create a migration path into App Center for current HockeyApp users.
