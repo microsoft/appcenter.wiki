@@ -75,7 +75,7 @@ Continue to improve support for the current HockeyApp user scenarios until the s
 - [x] View unsymbolicated crashes info [[#110](../issues/110)]
 - [x] Show unsymbolicated crashes and include in total counts [[#110](../issues/110), [#939](../issues/939)]
 - [x] Support deobfuscation for DexGuard [[#220](../issues/220)]
-- [ ] :runner: Upload Apple crash logs manually [[#289](../issues/289)]
+- [x] Upload Apple crash logs manually [[#289](../issues/289)]
 - [ ] Equivalent method for setting BitCrashManagerCallbacks [[#1719](https://github.com/microsoft/appcenter-sdk-apple/issues/1719)]
 
 ### Transition
