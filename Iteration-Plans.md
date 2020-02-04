@@ -1,4 +1,4 @@
-* ### [January 2020](https://github.com/microsoft/appcenter/issues/1621) (Latest)
+* ### [February 2020](https://github.com/microsoft/appcenter/issues/1621) (Latest)
 
 * ### [December 2019](https://github.com/microsoft/appcenter/issues/1494)
 
