@@ -31,6 +31,3 @@ This designates that the item is an issue that we are aware of and likely have n
 
 ### How items are selected
 Our roadmap provides a general guide for where our core priorities stand. A significant portion of our team are focused on delivering roadmap items every iteration, but bugs and feature requests will be selected to address issues impacting your everyday use of the service. 
-
-## Weekly
-Each week we will manage work items, crossing off completed features, triaging issues and publishing updates on our progress. Some changes and enhancements will then be either postponed to later iteration or moved back to the backlog.
