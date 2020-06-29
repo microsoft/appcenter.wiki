@@ -6,7 +6,7 @@ The work planned during an iteration is captured in the iteration plan (see [[It
 
 ## Planning
 
-Before each month, we prioritize features and changes to the service we plan to make in the next iteration. For features, change requests and bugs planned for an iteration, we will create new issues and label them with `plan item` and add a milestone for the specific month the iteration represents. Change requests, feature requests, and bugs that are assigned to a milestone encompass the planned work for the upcoming month. 
+Before each iteration period begins, we prioritize features and changes to the service we plan to make in the next iteration. For features, change requests and bugs planned for an iteration, we will create new issues and label them with `plan item` and add a milestone for the specific month the iteration represents. Change requests, feature requests, and bugs that are assigned to a milestone encompass the planned work for the upcoming month. 
 
 ### Issue types & Labels
 
@@ -22,7 +22,7 @@ We don't always create the best experience right away, but we are committed to a
 We'll share ideas or thoughts on potential future work we'll be tackling to get your input on the feature's importance and the general design.
 
 #### Plan Item
-Bugs, features and proposals are plan items added to iteration plans every month. We'll openly discuss design details and share early designs of the features we are working on.
+Bugs, features and proposals are plan items added to iteration plans. We'll openly discuss design details and share early designs of the features we are working on.
 
 #### Known Issue
 
